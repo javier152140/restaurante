@@ -1,7 +1,9 @@
-#Club {
+.Encabezado {
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 20px;
+    background-color: aquamarine;
+    color: chocolate;
+    padding: 10px 20px;
+    height:80px;
 }
